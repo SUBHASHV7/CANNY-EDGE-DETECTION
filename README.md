@@ -57,7 +57,7 @@ plt.show()
 
 # OUTPUT
 
-<img width="627" height="426" alt="download" src="https://github.com/user-attachments/assets/9e9d9dd1-7059-4ea7-87ec-3ac1255283db" />
+<img width="740" height="426" alt="download" src="https://github.com/user-attachments/assets/57c44428-593c-412c-b003-aeb18fa9d71b" />
 
 
 # RESULT
